@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oro da paladino Retribution al 60, WoW Forever</title>
+<meta name="description" content="Guida in italiano per fare oro da paladino Retribution di livello 60 su WoW Forever: Charger, Zul'Farrak, Felwood ed Eastern Plaguelands, con mappe e coordinate.">
+<meta property="og:title" content="Oro da paladino Retribution al 60">
+<meta property="og:description" content="Dove farmare su WoW Forever, con mappe, coordinate e mostri. E il cavallo epico con ~515g.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://stalioot.github.io/oro-paladino/img/epl.webp">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef0e6,#12150e);--card:light-dark(#fff,#1c2116);--ink:light-dark(#1a1d14,#e9e7da);--mute:light-dark(#555a48,#a7ab96);--line:light-dark(#d5d9c6,#2d3424);--plague:light-dark(#4f7d1c,#a5d65a);--gold:light-dark(#8a6400,#f2c94c);--red:light-dark(#b3261e,#ff7a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:0 16px 48px}
+h1,h2{font-family:Cinzel,Georgia,serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,50px)}
+h2{font-size:clamp(24px,3vw,32px);margin:40px 0 14px}
+h3{margin:0 0 4px;font-size:18px}
+h3.sub{font-size:21px;margin:28px 0 12px}
+.plan td:first-child{font-family:Cinzel,Georgia,serif;font-weight:700;color:var(--gold);font-size:20px}
+ul.list{padding-left:20px;max-width:75ch}ul.list li{margin:4px 0}
+p{max-width:70ch}
+header{background:#12150e;color:#e9e7da;padding:28px 16px 0}
+header .in{max-width:1240px;margin:0 auto}
+header p{color:#c9ccb8;margin:10px 0 18px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0 0 20px}
+.figs div b{display:block;font-size:28px;color:#f2c94c;line-height:1.1}
+.figs div span{font-size:14px;color:#a7ab96}
+.map{display:block;width:100%;height:auto;border-radius:6px}
+.hero{max-width:1240px;margin:0 auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;align-items:start}
+figure{margin:0}figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;margin-top:8px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid #000;vertical-align:-2px;margin-right:6px}
+.mobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.mob{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.mob img{display:block;width:100%;max-height:300px;aspect-ratio:1;object-fit:contain;background:#fff}
+.mob div{padding:12px 14px 14px}
+.mob .t{font-size:14px;color:var(--mute)}
+.mob .v{color:var(--plague);font-weight:700}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid #000;margin-right:6px;vertical-align:-1px}
+.small{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
+.small .mob img{aspect-ratio:1}
+.small .mob div{padding:8px 10px;font-size:14px}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.n{white-space:nowrap;font-weight:700}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px 12px 56px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--plague);color:#12150e;font-weight:700;display:grid;place-items:center}
+.callout{border:1px solid var(--gold);background:var(--card);padding:12px 14px;border-radius:8px}
+.warn{border:1px solid var(--red);background:var(--card);padding:12px 14px;border-radius:8px}
+.gold{color:var(--gold);font-weight:700}
+a{color:var(--plague)}
+.src{font-size:14px;color:var(--mute)}
+nav.top{scrollbar-width:thin;position:sticky;top:0;z-index:5;background:#12150e;border-bottom:1px solid #2d3424;overflow-x:auto;white-space:nowrap}
+nav.top div{max-width:1240px;margin:0 auto;padding:8px 16px;display:flex;gap:6px}
+nav.top a{flex:none;color:#e9e7da;text-decoration:none;font-size:14px;font-weight:600;padding:6px 10px;border-radius:999px;background:#1c2116}
+nav.top a:hover{background:#2d3424}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+code{user-select:all;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:14px;overflow-wrap:anywhere;cursor:copy}
+h3.farmt{font-family:Cinzel,Georgia,serif;font-size:clamp(22px,2.6vw,28px);margin:44px 0 6px;padding-top:14px;border-top:2px solid var(--line)}
+h4.sub{font-size:18px;margin:24px 0 10px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px}
+.best td{background:light-dark(#fff6d6,#2a2814)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:400;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <div class="in">
+  <h1>Oro da paladino Retribution al 60</h1>
+  <p>Per un paladino dell'Alleanza di livello 60 su WoW Forever: dove andare, chi uccidere, cosa vendere e quanto ti serve per il cavallo epico. Solo metodi ancora validi dopo le patch lette fino al 18 dicembre 2026.</p>
+  <div class="figs">
+   <div><b>~515g</b><span>per il Charger, il cavallo epico</span></div>
+   <div><b>1200g</b><span>quelli che paga chi non è paladino o warlock</span></div>
+   <div><b>40–60g/h</b><span>Zul'Farrak da solo, con il giro imparato</span></div>
+   <div><b>~13 h</b><span>per 515g, a 40g/h</span></div>
+  </div>
+ </div>
+</header>
+<nav class="top" aria-label="Sezioni"><div>
+ <a href="#piano">Piano</a><a href="#charger">Charger</a><a href="#farm">Farm</a><a href="#come">Come pullare</a><a href="#f-zf">Zul'Farrak</a><a href="#f-felwood">Felwood</a><a href="#f-epl">Fungal Vale</a><a href="#f-troll">Zul'Mashar</a><a href="#f-acqua">Elementali</a><a href="#quest">Quest</a><a href="#professioni">Professioni</a><a href="#evitare">Da evitare</a><a href="#fonti">Fonti</a>
+</div></nav>
+<main>
+
+<h2 id="piano">Il piano in breve</h2>
+<p class="src">Clicca un comando <code>/way</code> per selezionarlo, copialo e incollalo nella chat del gioco. Serve un addon per i waypoint, come WaypointUI o TomTom. I prezzi sono quelli di un'asta Alleanza europea del 20 dicembre 2026: controlla sempre la tua.</p>
+<table class="stack plan">
+ <thead><tr><th>#</th><th>Cosa</th><th>Quanto rende</th><th>Sforzo</th></tr></thead>
+ <tbody>
+  <tr><td>1</td><td><a href="#charger">Fai la quest del Charger</a> e non comprare il riding</td><td class="n">Risparmi ~685g</td><td>Qualche sera e due dungeon in gruppo</td></tr>
+  <tr><td>2</td><td><a href="#f-zf">Boss di Zul'Farrak</a> da solo</td><td class="n">40–60g/h</td><td>Il giro va imparato. Massimo 5 ingressi l'ora</td></tr>
+  <tr><td>3</td><td><a href="#f-felwood">Living Essence</a> in Felwood</td><td class="n">30–60g/h</td><td>Facile, mostri sotto il tuo livello</td></tr>
+  <tr><td>4</td><td><a href="#f-epl">Eastern Plaguelands</a>: Fungal Vale, troll, elementali</td><td class="n">20–50g/h</td><td>Tre posti vicini: se uno è pieno, vai all'altro</td></tr>
+  <tr><td>5</td><td><a href="#quest">Quest settimanale</a> a Booty Bay</td><td class="n">10–100g a settimana</td><td>Una quest</td></tr>
+ </tbody>
+</table>
+<p><b>Da dove partire:</b> Felwood per la prima ora, perché non devi imparare niente. Poi prova Zul'Farrak: i primi giri saranno lenti, dal quinto o sesto in poi conviene.</p>
+
+<h2 id="charger">1. Il Charger: il tuo obiettivo è 515g</h2>
+<p class="callout"><b>Non comprare Journeyman Riding dal trainer.</b> Dalla patch del 25 novembre l'ultima quest del Charger ti insegna anche il riding epico. Le altre classi pagano 1000g di skill e 200g di cavallo; tu paghi 350g di quest più i materiali.</p>
+<div class="two">
+ <div>
+  <h3 class="sub">Cosa comprare</h3>
+  <table class="stack">
+   <thead><tr><th>Cosa</th><th>Quanti</th><th>Costo</th><th>Dove</th></tr></thead>
+   <tbody>
+    <tr><td>Oro per le quest</td><td>150 + 150 + 50</td><td class="n gold">350g</td><td>Rohan, Grimand e la stalliera di Southshore</td></tr>
+    <tr><td>Arcanite Bar</td><td>6</td><td class="n">~149g</td><td>Asta, 24,9g l'uno</td></tr>
+    <tr><td>Pristine Black Diamond</td><td>1</td><td class="n">~11,5g</td><td>Asta, o drop dai mostri 55–60</td></tr>
+    <tr><td>Runecloth</td><td>40</td><td class="n">~2g</td><td>Lo raccogli farmando</td></tr>
+    <tr><td>Azerothian Diamond</td><td>1</td><td class="n">~1,1g</td><td>Asta</td></tr>
+    <tr><td>Arthas' Tears</td><td>10</td><td class="n">~1,1g</td><td>Asta</td></tr>
+    <tr><td>Enriched Manna Biscuit</td><td>20</td><td class="n">pochi g</td><td>Quartermaster dell'Argent Dawn, da Friendly: per esempio a Light's Hope Chapel</td></tr>
+    <tr><td>Stratholme Holy Water</td><td>5</td><td class="n">0g</td><td>Casse dentro Stratholme. Si lega: non si può comprare</td></tr>
+   </tbody>
+  </table>
+  <p><b>Risparmia ~60g sull'Arcanite:</b> compra 6 Arcane Crystal (14,4g) e 6 Thorium Bar, poi chiedi a un alchimista di trasmutarli. Ti costano circa 15g a barra invece di 25, più la mancia. La trasmutazione ha un cooldown, quindi servono più alchimisti o più giorni.</p>
+ </div>
+ <div>
+  <h3 class="sub">I passi, in ordine</h3>
+  <ol class="steps">
+   <li><b>Stormwind, Cathedral of Light.</b> Parla con Duthorian Rall, poi con Lord Grayson Shadowbreaker. Prendi entrambe le quest che ti offre. <code>/way Stormwind City 48.5 50.0 Grayson</code></li>
+   <li><b>Ironforge, Mystic Ward.</b> Dai 150g a High Priest Rohan per il censer e riportalo a Grayson.</li>
+   <li><b>Terrordale, Eastern Plaguelands.</b> Uccidi 25 Terrordale Spirit: pulisci intorno a un cerchio verde a terra, mettiti dentro e usa il censer. Ne escono da 1 a 3 alla volta. Da solo servono circa 30 minuti. <code>/way Eastern Plaguelands 12.5 22.0 Terrordale</code></li>
+   <li><b>Stormwind, Dwarven District.</b> Dai a Grimand Elmore i materiali e 150g, poi porta la bardatura a Grayson. <code>/way Stormwind City 59.6 34.0 Grimand</code></li>
+   <li><b>Southshore.</b> Merideth Carlson ti dà il mangime per 50g e 20 biscotti. Fallo prima di Dire Maul. <code>/way Hillsbrad Foothills 52.0 55.6 Merideth</code></li>
+   <li><b>Dire Maul West, in gruppo.</b> Uccidi Tendris Warpwood, poi prendi lo spirito del cavallo e dagli il mangime. Per la porta serve la Crescent Key o un rogue.</li>
+   <li><b>Stormwind.</b> Torna da Grayson con la bardatura e i due diamanti.</li>
+   <li><b>Scholomance, in gruppo.</b> Supera le quattro ondate di spiriti, uccidi Death Knight Darkreaver e redimi il cavallo. Impari Charger e Journeyman Riding.</li>
+  </ol>
+ </div>
+</div>
+<p><b>Hai già il Charger ma non il riding?</b> Se l'hai finito prima del 25 novembre, parla con Grayson: te lo insegna gratis.</p>
+
+<h2 id="farm">2. Il farm: scegli dove andare</h2>
+<p>Le stime all'ora vengono dalle guide e da chi ha cronometrato. Alcuni di quei siti vendono oro, quindi prendile come valore alto. Il valore ogni 100 kill l'ho calcolato con i drop di Wowhead Forever e i prezzi del 20 dicembre, contando solo l'oggetto indicato.</p>
+<table class="stack">
+ <thead><tr><th>Farm</th><th>Volo</th><th>Livello</th><th>Oggetto e valore</th><th>Stima all'ora</th><th>In breve</th></tr></thead>
+ <tbody>
+  <tr class="best"><td><a href="#f-zf">Boss di Zul'Farrak</a></td><td>Gadgetzan</td><td>44–48 élite</td><td>Blu dei boss: 7–12g a giro</td><td class="n gold">40–60g/h</td><td>Il migliore senza professioni. Nessuno ti ruba i mostri.</td></tr>
+  <tr><td><a href="#f-felwood">Irontree Cavern, Felwood</a></td><td>Talonbranch Glade</td><td>52–56</td><td>Living Essence: ~19g ogni 100 kill nella grotta, ~46g sui Withered Protector</td><td class="n">30–60g/h</td><td>Il più semplice.</td></tr>
+  <tr><td><a href="#f-epl">Fungal Vale e Noxious Glade</a></td><td>Light's Hope Chapel</td><td>57–60</td><td>Ricetta da 5,2g: ~6g ogni 100 cultisti, più verdi e casse</td><td class="n">15–40g/h, 70+ con Mining</td><td>Non morti: Exorcism e Holy Wrath funzionano.</td></tr>
+  <tr><td><a href="#f-troll">Troll di Zul'Mashar</a></td><td>Light's Hope Chapel</td><td>57–59</td><td>Powerful Mojo: ~3g ogni 100 kill, più monete e stoffa</td><td class="n">~50g/h</td><td>Molti spawn vicini, ma attento agli Hex.</td></tr>
+  <tr><td><a href="#f-acqua">Elementali d'acqua</a></td><td>Light's Hope Chapel</td><td>56–58</td><td>Essence of Water: ~50g ogni 100 kill</td><td class="n">20–50g/h</td><td>Il valore per kill più alto, ma solo 13 spawn segnati.</td></tr>
+ </tbody>
+</table>
+
+<h3 class="sub" id="come">Come pullare da Retribution</h3>
+<ol class="steps">
+ <li><b>Arma a due mani lenta.</b> Seal of Command e Holy Strike colpiscono in base al danno dell'arma. La specializzazione nelle due mani aumenta anche il danno Holy.</li>
+ <li><b>3–4 mostri alla volta, non di più.</b> Il bonus di Consecration vale solo per i primi 4 bersagli. All'aperto i mostri fanno il 20% di danno in più dal 1° dicembre.</li>
+ <li><b>Gestisci il mana.</b> Su un mostro che dura metti Judgement of Wisdom, poi rimetti il tuo Seal: il Judgement non lo consuma più. Se scendi con la vita, passa a Seal of Light.</li>
+ <li><b>Sui non morti</b> usa Exorcism appena è pronto e Holy Wrath quando ne hai tre o più addosso: li stordisce per 2 secondi. Su troll, elementali e cultisti non funzionano.</li>
+ <li><b>Hammer of Justice sui caster e sulle cure.</b> Non hai un interrupt vero: tienilo pronto.</li>
+ <li><b>Divine Shield e Lay on Hands</b> sono la tua uscita quando arriva un secondo gruppo. Con lo scudo attivo puoi curarti o fuggire.</li>
+</ol>
+<p><b>Prima di partire:</b> borse vuote, Hearthstone nella locanda più vicina, cibo e acqua. Vendi al vendor i grigi e i verdi con statistiche inutili; per gli altri guarda prima l'asta.</p>
+
+<h3 class="farmt" id="f-zf">Zul'Farrak: i boss da solo</h3>
+<div class="facts"><span>Tanaris</span><span>Volo: Gadgetzan</span><span>7 boss in 9–12 minuti</span><span>5 ingressi l'ora</span><span>~7g a giro con 5 boss, ~12g con 7</span></div>
+<div class="two">
+ <figure><img class="map" src="img/tanaris.webp" width="1100" height="652" alt="Mappa del nord di Tanaris: ingresso di Zul'Farrak a nord-ovest, Gadgetzan a est"><figcaption>Metti l'Hearthstone a Gadgetzan. <code>/way Tanaris 38.7 19.9 Zul'Farrak</code></figcaption></figure>
+ <div>
+  <h4 class="sub" style="margin-top:0">Prima: il Mallet of Zul'Farrak</h4>
+  <p>Serve per suonare il gong e far uscire Gahz'rilla. Non c'è nessuna quest da fare, e lo prendi una volta sola.</p>
+  <ol class="steps">
+   <li>Vai all'Altar of Zul, nelle Hinterlands, uccidi Qiaga the Keeper e prendi il <b>Sacred Mallet</b>. <code>/way The Hinterlands 48.6 68.2 Qiaga</code></li>
+   <li>Portalo in cima a Jintha'Alor e usalo all'altare: diventa il <b>Mallet of Zul'Farrak</b>. Lì ci sono troll élite. <code>/way The Hinterlands 59.0 77.0 Altare</code></li>
+  </ol>
+ </div>
+</div>
+<h4 class="sub">Il giro</h4>
+<ol class="steps">
+ <li><b>Ingresso.</b> Passa in mezzo ai primi due troll saltando: se cammini li attiri. Se qualcuno ti segue, sali sui blocchi di pietra vicino alla stanza di Theka e aspetta di uscire dal combattimento.</li>
+ <li><b>Antu'sul</b>, nella conca dei basilischi a est. Usa qui i cooldown grossi e distruggi subito i totem. Un suo servo può stordirti per 8 secondi: è la morte più comune del giro, quindi bevi la pozione presto.</li>
+ <li><b>Theka the Martyr</b>, nella stanza degli scarabei. Niente Consecration sugli scarabei. Verso il 30% di vita diventa immune ai colpi fisici per circa 30 secondi: usa <b>Hammer of Justice poco prima del 30%</b> e portalo sotto mentre è stordito.</li>
+ <li><b>Witch Doctor Zum'rah</b>, nel cimitero. Interrompi le cure con Hammer of Justice, uccidi ogni Ward appena compare e pulisci gli zombie con Consecration. Exorcism funziona su di loro.</li>
+ <li><b>Il salto del muro.</b> Sali sul primo blocco, poi sul secondo, e salta nella fessura tra la collina e il muro. Girati un po' verso l'esterno e ripeti salto e passo indietro (Spazio e S) finché sei in cima. Le prime volte servono più tentativi.</li>
+ <li><b>Ruuzlu e Chief Ukorz.</b> All'inizio non si possono attaccare. Attira i due Sandfury Shadowhunter lì vicino, nasconditi dietro un angolo così ti raggiungono e trascinali fino ai boss. Uccidi gli Shadowhunter lontano dalla piattaforma: dopo circa un minuto i boss tornano attaccabili. Uccidi prima Ruuzlu e tieni Divine Shield per l'Hex.</li>
+ <li><b>Hydromancer Velratha e Gahz'rilla</b>, alla vasca. Scendi dalla collina tenendo il muro a sinistra, suona il gong e uccidi Velratha mentre Gahz'rilla sale. Combatti Gahz'rilla stando nell'acqua.</li>
+ <li><b>Rari e reset.</b> Uscendo cerca i tre rari con <code>/tar Sandarr</code> <code>/tar Zerillis</code> <code>/tar Dustwraith</code>. Quasi sempre lasciano un blu. Poi esci e resetta l'istanza.</li>
+</ol>
+<p class="callout"><b>Non riesci nel salto?</b> Fai solo Antu'sul, Theka, Zum'rah, Velratha e Gahz'rilla: circa 7g a giro.</p>
+<div class="small" style="margin-top:16px">
+ <div class="mob"><img src="img/m7353.webp" alt="Antu'sul, troll con cresta arancione" loading="lazy"><div><b>Antu'sul</b><br><span class="v">~1,8g</span></div></div>
+ <div class="mob"><img src="img/m6434.webp" alt="Witch Doctor Zum'rah, troll con maschera e veste rossa" loading="lazy"><div><b>Zum'rah</b><br><span class="v">~1,1g</span></div></div>
+ <div class="mob"><img src="img/m6687.webp" alt="Ruuzlu, troll in armatura rossa" loading="lazy"><div><b>Ruuzlu</b><br><span class="v">~2,3g</span></div></div>
+ <div class="mob"><img src="img/m6439.webp" alt="Chief Ukorz Sandscalp, troll in armatura rossa e nera" loading="lazy"><div><b>Chief Ukorz</b><br><span class="v">~2,5g</span></div></div>
+ <div class="mob"><img src="img/m7271.webp" alt="Gahz'rilla, idra azzurra a tre teste" loading="lazy"><div><b>Gahz'rilla</b><br><span class="v">~1,7g</span></div></div>
+</div>
+<p class="src">Valore medio dei blu a boss secondo ConquestCapped. Mancano Theka (~1,1g) e Velratha (~1,4g).</p>
+<h4 class="sub">Cosa fare del bottino</h4>
+<ul class="list">
+ <li><b>I blu dei boss si legano:</b> le armi vanno al vendor. Se hai Enchanting, disincanta i pezzi che il vendor paga meno di 1g: danno una Large Radiant Shard, che all'asta vale <span class="gold">1,36g</span>.</li>
+ <li><b>Brainlash</b>, epico raro dai mostri normali: <span class="gold">~45g</span> all'asta. Guarda sempre il prezzo di ogni epico e verde vendibile prima di darlo al vendor.</li>
+</ul>
+
+<h3 class="farmt" id="f-felwood">Felwood: Living Essence a Irontree</h3>
+<div class="facts"><span>Volo: Talonbranch Glade</span><span>Livello 52–56</span><span>30–35g/h di sole essenze, ~60g/h in tutto</span><span>Living Essence: 5,35g</span></div>
+<figure><img class="map" src="img/felwood.webp" width="1100" height="676" alt="Mappa del nord di Felwood con i mostri di Irontree Cavern a est e i Toxic Horror nelle pozze verdi a ovest"></figure>
+<div class="legend"><span><i style="background:#50e65a"></i>Warpwood Shredder</span><span><i style="background:#ffdc28"></i>Warpwood Moss Flayer</span><span><i style="background:#3cc8ff"></i>Toxic Horror</span></div>
+<ol class="steps" style="margin-top:14px">
+ <li><b>Vola a Talonbranch Glade</b> e vai a nord-ovest fino alla grotta. <code>/way Felwood 55.9 17.0 Irontree Cavern</code></li>
+ <li><b>Entra e gira in tondo.</b> Punta agli Shredder: lasciano la Living Essence il doppio delle volte rispetto ai Moss Flayer, che in più ti bloccano con le radici. <code>/way Felwood 57.6 19.8 Shredder</code></li>
+ <li><b>Se la grotta è vuota o affollata</b>, esci nel bosco a ovest e cerca i Withered Protector, tra 46–53 e 15–30. Camminano sparsi, ma hanno la percentuale più alta.</li>
+</ol>
+<div class="mobs" style="margin-top:16px">
+ <div class="mob"><img src="img/m2832.webp" alt="Warpwood Shredder, creatura di legno scuro e rosso" loading="lazy"><div><h3><span class="dot" style="background:#50e65a"></span>Warpwood Shredder</h3><span class="t">Livello 53–54</span><br><span class="v">Living Essence 4,9%</span></div></div>
+ <div class="mob"><img src="img/m8389.webp" alt="Warpwood Moss Flayer, creatura di legno scuro" loading="lazy"><div><h3><span class="dot" style="background:#ffdc28"></span>Warpwood Moss Flayer</h3><span class="t">Livello 52–53, ti immobilizza</span><br><span class="v">Living Essence 2,4%</span></div></div>
+ <div class="mob"><img src="img/m12929.webp" alt="Withered Protector, treant coperto di foglie" loading="lazy"><div><h3>Withered Protector</h3><span class="t">Livello 55–56, nel bosco</span><br><span class="v">Living Essence ~8,7%</span> <span class="t">(su soli 276 kill registrati)</span></div></div>
+</div>
+<h4 class="sub">Il giro di Arei, solo per l'Alleanza</h4>
+<p>Una scorta che puoi ripetere quante volte vuoi: chi l'ha provata riporta circa 60g/h. Ti serve il <b>Flute of the Ancients</b>, che ricevi dalla quest <b>Purified!</b> della catena Alleanza di Felwood. Non buttarlo.</p>
+<ol class="steps">
+ <li>Usa il flauto davanti alla statua finché compare Arei. Può servire più di un tentativo. <code>/way Felwood 50.0 30.5 Statua</code></li>
+ <li>Prendi la quest <b>Ancient Spirit</b> e segui Arei verso nord, uccidendo ogni treant lungo la strada.</li>
+ <li>Alle pozze compaiono tre <b>Toxic Horror</b>: uccidili e raccogli. Secondo ConquestCapped lasciano Essence of Water (4,26g). <code>/way Felwood 50.0 26.0 Pozze</code></li>
+ <li><b>Abbandona la quest</b> invece di finirla. Dopo circa 30 secondi Arei è di nuovo alla statua.</li>
+</ol>
+
+<h3 class="farmt" id="f-epl">Eastern Plaguelands: Fungal Vale e Noxious Glade</h3>
+<div class="facts"><span>Volo: Light's Hope Chapel, 71,7 49,6</span><span>Livello 57–60</span><span>15–40g/h senza professioni</span><span>70+ con Mining</span></div>
+<p>Tutti i farm che seguono sono in questa zona. Le coordinate sono state controllate sulla mappa di Forever, che è diversa da quella del Classic: molte guide online usano ancora i numeri vecchi.</p>
+<figure><img class="map" src="img/epl.webp" width="1100" height="732" alt="Mappa di Eastern Plaguelands con Fungal Vale a ovest, Noxious Glade a est, Zul'Mashar a nord e due pozze con elementali"></figure>
+<div class="legend"><span><i style="background:#c878ff"></i>Cultisti</span><span><i style="background:#ffdc28"></i>Troll di Zul'Mashar</span><span><i style="background:#3cc8ff"></i>Elementali d'acqua</span></div>
+<div class="two" style="margin-top:20px">
+ <figure><img class="map" src="img/fungal.webp" width="1100" height="903" loading="lazy" alt="Mappa di Fungal Vale: si entra da sud-ovest e si sale fino alla conca"><figcaption><b>Fungal Vale.</b> Dalla strada sali verso nord-est. <code>/way Eastern Plaguelands 29.2 53.0 Ingresso</code></figcaption></figure>
+ <figure><img class="map" src="img/noxious.webp" width="1100" height="732" loading="lazy" alt="Mappa di Noxious Glade: si entra da sud-ovest e si sale fino alla conca"><figcaption><b>Noxious Glade.</b> È la più vicina al volo. <code>/way Eastern Plaguelands 66.2 43.2 Ingresso</code></figcaption></figure>
+</div>
+<div class="legend"><span><i style="background:#c878ff"></i>Shadowmage e Dark Adept</span><span><i style="background:#ff8c3c"></i>Altri non morti</span><span><i style="background:#3cc8ff"></i>Elementali d'acqua</span></div>
+<ol class="steps" style="margin-top:14px">
+ <li><b>Risali il sentiero</b> uccidendo quello che trovi, poi gira la conca lungo il bordo. Quando torni al punto di partenza i primi sono già rinati.</li>
+ <li><b>Shadowmage e Dark Adept uno alla volta.</b> Ti stordiscono e lanciano Shadow Bolt. Sono umani: Exorcism e Holy Wrath non funzionano.</li>
+ <li><b>Gli altri a gruppi di 3</b>, con Consecration, Exorcism e Holy Wrath.</li>
+ <li><b>Apri ogni Solid Chest:</b> ce ne sono 3 nella Fungal Vale e 3–4 nella Noxious Glade.</li>
+ <li><b>Se la conca è occupata</b>, passa all'altra o ai troll di Zul'Mashar.</li>
+</ol>
+<div class="mobs" style="margin-top:16px">
+ <div class="mob"><img src="img/m10421.webp" alt="Shadowmage, umano con veste nera e viola" loading="lazy"><div><h3><span class="dot" style="background:#c878ff"></span>Shadowmage</h3><span class="t">Livello 59–60, umano</span><br><span class="v">Recipe: Greater Shadow Protection Potion 1,1%</span></div></div>
+ <div class="mob"><img src="img/m10408.webp" alt="Dark Adept, umana con veste nera e verde" loading="lazy"><div><h3><span class="dot" style="background:#c878ff"></span>Dark Adept</h3><span class="t">Livello 59, umana</span><br><span class="v">Stessa ricetta 1,3%</span></div></div>
+ <div class="mob"><img src="img/m7858.webp" alt="Abomination, non morto enorme e cucito" loading="lazy"><div><h3><span class="dot" style="background:#ff8c3c"></span>Abomination</h3><span class="t">Livello 59–60, non morto</span><br><span class="v">Schematic: EZ-Thro Dark Bomb 1%</span></div></div>
+ <div class="mob"><img src="img/m8783.webp" alt="Death Singer, banshee azzurra" loading="lazy"><div><h3><span class="dot" style="background:#ff8c3c"></span>Death Singer</h3><span class="t">Livello 57–59, non morto</span><br><span class="v">Runecloth 33%</span></div></div>
+ <div class="mob"><img src="img/m571.webp" alt="Diseased Flayer, ghoul grigio" loading="lazy"><div><h3><span class="dot" style="background:#ff8c3c"></span>Diseased Flayer</h3><span class="t">Livello 57–59, non morto</span><br><span class="v">Runecloth 34%</span></div></div>
+ <div class="mob"><img src="img/m11396.webp" alt="Dread Weaver, scheletro con armatura e veste rossa" loading="lazy"><div><h3><span class="dot" style="background:#ff8c3c"></span>Dread Weaver</h3><span class="t">Livello 58–59, solo Noxious Glade</span><br><span class="v">Runecloth 34%</span></div></div>
+</div>
+<h4 class="sub">Cosa vendere</h4>
+<table class="stack">
+ <thead><tr><th>Oggetto</th><th>Prezzo 20/12</th><th>Cosa farne</th></tr></thead>
+ <tbody>
+  <tr><td>Recipe: Greater Shadow Protection Potion</td><td class="n gold">5,20g</td><td>Asta. Nei giorni prima è stata tra 3 e 8,5g: se è bassa, aspetta</td></tr>
+  <tr><td>Schematic: EZ-Thro Dark Bomb</td><td class="n">1,23g</td><td>Asta</td></tr>
+  <tr><td>Star Ruby</td><td class="n">0,52g</td><td>Asta</td></tr>
+  <tr><td>Runecloth</td><td class="n">0,05g</td><td>Tienine 40 per il Charger, il resto all'asta a stack</td></tr>
+  <tr><td>Ichor of Undeath</td><td class="n">0,04g</td><td>Confronta con il vendor</td></tr>
+  <tr><td>Invader's Scourgestone</td><td class="n">non si vende</td><td>Consegnale all'Argent Dawn: la reputazione ti serve per i biscotti del Charger</td></tr>
+ </tbody>
+</table>
+
+<h3 class="farmt" id="f-troll">Troll di Zul'Mashar</h3>
+<div class="facts"><span>Nord di Eastern Plaguelands</span><span>Livello 57–59</span><span>~50g la prima ora per ConquestCapped</span><span>50 spawn segnati</span></div>
+<div class="two">
+ <figure><img class="map" src="img/zulmashar.webp" width="1100" height="666" loading="lazy" alt="Mappa di Zul'Mashar: si entra da sud-ovest e si sale fino alla piramide a nord-est">
+ <div class="legend"><span><i style="background:#ffdc28"></i>Shadowhunter</span><span><i style="background:#ff5a5a"></i>Cannibal</span><span><i style="background:#3cc8ff"></i>Scout</span></div></figure>
+ <ol class="steps">
+  <li><b>Entra da sud-ovest</b> e sali lungo il sentiero. <code>/way Eastern Plaguelands 55.4 17.8 Ingresso</code></li>
+  <li><b>Arriva alla piramide</b> pulendo i lati e torna indietro. Lascia stare il gruppo al centro: gli stordimenti si sommano. <code>/way Eastern Plaguelands 63.4 8.1 Piramide</code></li>
+  <li><b>Preferisci gli Shadowhunter.</b> Mai due Cannibal insieme: l'Hex dura 5 secondi e non puoi fare niente.</li>
+  <li><b>Tieni Hammer of Justice per gli Scout</b>, che a poca vita scappano a chiamare aiuto.</li>
+  <li><b>Cerca i due rari</b> vicino alla piramide: Warlord Thresh'jin e Zul'Brin Warpbranch.</li>
+ </ol>
+</div>
+<div class="mobs" style="margin-top:16px">
+ <div class="mob"><img src="img/m10438.webp" alt="Mossflayer Shadowhunter, troll verde in armatura scura" loading="lazy"><div><h3><span class="dot" style="background:#ffdc28"></span>Mossflayer Shadowhunter</h3><span class="t">Livello 58–59, il più facile</span><br><span class="v">Powerful Mojo 5,7%, Runecloth 38%</span></div></div>
+ <div class="mob"><img src="img/m10434.webp" alt="Mossflayer Cannibal, troll verde con cresta rossa" loading="lazy"><div><h3><span class="dot" style="background:#ff5a5a"></span>Mossflayer Cannibal</h3><span class="t">Livello 57–59, uno alla volta</span><br><span class="v">Powerful Mojo 5,8%, Runecloth 37%</span></div></div>
+ <div class="mob"><img src="img/m10442.webp" alt="Mossflayer Scout, troll verde con spalline di cuoio" loading="lazy"><div><h3><span class="dot" style="background:#3cc8ff"></span>Mossflayer Scout</h3><span class="t">Livello 57–58, scappa</span><br><span class="v">Powerful Mojo 5,8%, Runecloth 36%</span></div></div>
+</div>
+<p><b>Powerful Mojo:</b> 0,50g all'asta il 20 dicembre, ma nei giorni prima era a 0,20g, cioè quanto paga il vendor. Guarda il prezzo prima di metterlo in vendita. Il grosso dell'oro qui viene da monete, grigi e verdi.</p>
+
+<h3 class="farmt" id="f-acqua">Elementali d'acqua</h3>
+<div class="facts"><span>Due pozze in Eastern Plaguelands</span><span>Livello 56–58</span><span>20–50g/h</span><span>Essence of Water: 4,26g</span></div>
+<div class="two">
+ <ol class="steps">
+  <li><b>Pozza ovest</b>, appena a est della Fungal Vale. <code>/way Eastern Plaguelands 43.5 41.5 Pozza ovest</code></li>
+  <li><b>Pozza est</b>, tra Zul'Mashar e la Noxious Glade. <code>/way Eastern Plaguelands 62.5 27.5 Pozza est</code></li>
+  <li><b>Usale come tappa</b> mentre passi da un farm all'altro. Pulisci la pozza e riparti: aspettare il respawn fermo non rende.</li>
+  <li><b>Se c'è già qualcuno, vai via.</b> Con così pochi mostri in due non guadagna nessuno.</li>
+ </ol>
+ <div class="mob"><img src="img/m11172.webp" alt="Elementale d'acqua verde con bracciali" loading="lazy" style="aspect-ratio:16/10"><div><h3><span class="dot" style="background:#3cc8ff"></span>Plague Monstrosity e Blighted Horror</h3><span class="t">Livello 56–58, stesso aspetto</span><br><span class="v">Essence of Water 10,9% e 12,4%</span></div></div>
+</div>
+
+<h2 id="quest">3. La quest settimanale</h2>
+<p>A Booty Bay il goblin <b>Pix Xizzix</b> dà <b>In Demand</b>, una quest a settimana per i livelli 60. In premio ricevi una borsa con un tesoro da dare al vendor: vale <span class="gold">10, 20, 40 o 100g</span>, a fortuna. <code>/way Stranglethorn Vale 28.5 75.9 Pix Xizzix</code></p>
+<p>Gli oggetti richiesti cambiano ogni settimana tra quattro versioni: Titan Relics, Blackrock Legal Records, Ancient Elven Curiosities e Plague Records. Leggi quale c'è prima di scegliere il dungeon della serata.</p>
+
+<h2 id="professioni">4. Professioni che pagano</h2>
+<ul class="list">
+ <li><b>Mining</b> è la più adatta: un Arcane Crystal vale <span class="gold">14,4g</span> e ne servono sei per il Charger. Fungal Vale e Noxious Glade hanno circa 5 Rich Thorium Vein ciascuna. Un paladino con Mining ha segnato 86g/h in due ore.</li>
+ <li><b>Herbalism:</b> dal 17 dicembre ogni nodo dà il doppio delle erbe e quelle di alto livello hanno l'1–3% di contenere un Black Lotus (<span class="gold">11g</span>). Le altre erbe stanno però scendendo di prezzo.</li>
+ <li><b>Enchanting</b> serve soprattutto a Zul'Farrak, per i blu che il vendor paga poco.</li>
+</ul>
+<p>Con Mining attivo non puoi usare Sense Undead: sulla minimappa funziona un solo tracciamento alla volta.</p>
+
+<h2 id="evitare">Da evitare</h2>
+<div class="warn">
+ <ul class="list" style="margin:0">
+  <li><b>Metodi corretti dalle patch:</b> i cultisti di Blackmaw Hold (17/11), l'Obsidian Sentinel di Uldaman (23/11), il Tribute di Dire Maul e i reagenti dei dungeon (7/12).</li>
+  <li><b>Craftare armature per il vendor:</b> dal 10 novembre valgono la metà.</li>
+  <li><b>Il cimitero di Zul'Farrak:</b> dal 12 novembre i giocatori segnalano zombie senza bottino.</li>
+  <li><b>I pull enormi del paladino Protection</b> a Scarlet Monastery, Stockade o Maraudon: servono scudo, spine e il set Krol'dok. Da Retribution muori.</li>
+  <li><b>Tyr's Hand:</b> circa 9g/h.</li>
+  <li><b>Dust Stormer in Silithus:</b> l'Essence of Air è crollata da 1,4g a 0,33g in pochi giorni.</li>
+ </ul>
+</div>
+
+<h2 id="fonti">Fonti</h2>
+<p class="src">Drop e mostri: <a href="https://www.wowhead.com/forever">Wowhead Forever</a>. Posizioni: QuestieDB Forever. Farm: <a href="https://conquestcapped.com/guides/wow-forever/zul-farrak-gold-farm/">Zul'Farrak</a>, <a href="https://conquestcapped.com/guides/wow-forever/living-essence-farm/">Living Essence</a>, <a href="https://conquestcapped.com/guides/wow-forever/eastern-plaguelands-gold-farm/">Eastern Plaguelands</a>, <a href="https://conquestcapped.com/guides/wow-forever/zul-mashar-gold-farm/">Zul'Mashar</a>, <a href="https://conquestcapped.com/guides/wow-forever/elemental-farming/">elementali</a>, <a href="https://conquestcapped.com/guides/wow-forever/wow-forever-paladin-mount/">Charger</a> e <a href="https://conquestcapped.com/guides/wow-forever/wow-forever-weekly-quest/">quest settimanale</a> su ConquestCapped; <a href="https://foreverstacks.com/classes/paladin/retribution/">ForeverStacks</a>. Patch: <a href="https://worldofwarcraft.blizzard.com/en-us/news/24315281">hotfix Blizzard del 18 dicembre 2026</a>. Prezzi: asta Alleanza EU, 20 dicembre 2026. ConquestCapped vende oro: comprarlo è vietato da Blizzard e può costarti l'account. World of Warcraft e le immagini di gioco sono di Blizzard Entertainment.</p>
+</main>
+</body>
+</html>
